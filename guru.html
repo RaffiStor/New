@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Data Guru</title>
+
+<link
+rel="stylesheet"
+href="css/guru.css">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>SMPNSATUKURUN</h2>
+
+<p>BY RAFFI</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+🏠 Dashboard
+</a>
+</li>
+
+<li>
+<a href="siswa.html">
+🎓 Siswa
+</a>
+</li>
+
+<li>
+<a href="guru.html"
+class="active">
+👨‍🏫 Guru
+</a>
+</li>
+
+<li>
+<a href="pengumuman.html">
+📢 Pengumuman
+</a>
+</li>
+
+<li>
+<a href="upload.html">
+📁 Upload
+</a>
+</li>
+
+<li>
+<a href="users.html">
+👥 Users
+</a>
+</li>
+
+<li>
+<a href="settings.html">
+⚙️ Settings
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+
+<h1>Data Guru</h1>
+
+<button
+class="add-btn"
+onclick="openModal()">
+
++ Tambah Guru
+
+</button>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Cari guru..."
+onkeyup="searchGuru()">
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>NIP</th>
+<th>Nama Guru</th>
+<th>Mata Pelajaran</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody id="guruTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<div
+class="modal"
+id="modal">
+
+<div
+class="modal-content">
+
+<h2>
+Tambah Guru
+</h2>
+
+<input
+type="text"
+id="nip"
+placeholder="NIP">
+
+<input
+type="text"
+id="nama"
+placeholder="Nama Guru">
+
+<input
+type="text"
+id="mapel"
+placeholder="Mata Pelajaran">
+
+<div
+class="modal-action">
+
+<button
+onclick="saveGuru()">
+
+Simpan
+
+</button>
+
+<button
+onclick="closeModal()">
+
+Batal
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script
+src="js/guru.js">
+</script>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Data Siswa
+</title>
+
+<link
+rel="stylesheet"
+href="css/siswa.css">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>
+SMPNSATUKURUN
+</h2>
+
+<p>
+BY RAFFI
+</p>
+
+</div>
+
+<ul>
+
+<li>
+<a href="dashboard.html">
+🏠 Dashboard
+</a>
+</li>
+
+<li>
+<a href="siswa.html"
+class="active">
+🎓 Siswa
+</a>
+</li>
+
+<li>
+<a href="guru.html">
+👨‍🏫 Guru
+</a>
+</li>
+
+<li>
+<a href="pengumuman.html">
+📢 Pengumuman
+</a>
+</li>
+
+<li>
+<a href="upload.html">
+📁 Upload
+</a>
+</li>
+
+<li>
+<a href="users.html">
+👥 Users
+</a>
+</li>
+
+<li>
+<a href="settings.html">
+⚙️ Settings
+</a>
+</li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+
+<h1>
+Data Siswa
+</h1>
+
+<button
+onclick="openModal()"
+class="add-btn">
+
++ Tambah Siswa
+
+</button>
+
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="search"
+placeholder="Cari siswa..."
+onkeyup="searchSiswa()">
+
+</div>
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>NIS</th>
+<th>Nama</th>
+<th>Kelas</th>
+<th>Aksi</th>
+
+</tr>
+
+</thead>
+
+<tbody id="siswaTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<div
+class="modal"
+id="modal">
+
+<div class="modal-content">
+
+<h2>
+Tambah Siswa
+</h2>
+
+<input
+type="text"
+id="nis"
+placeholder="NIS">
+
+<input
+type="text"
+id="nama"
+placeholder="Nama">
+
+<input
+type="text"
+id="kelas"
+placeholder="Kelas">
+
+<div class="modal-action">
+
+<button
+onclick="saveSiswa()">
+
+Simpan
+
+</button>
+
+<button
+onclick="closeModal()">
+
+Batal
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script
+src="js/siswa.js">
+</script>
+
+</body>
+</html>

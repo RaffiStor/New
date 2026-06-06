@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Pengumuman</title>
+
+<link
+rel="stylesheet"
+href="css/pengumuman.css">
+
+<link
+href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>SMPNSATUKURUN</h2>
+
+<p>BY RAFFI</p>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html">🏠 Dashboard</a></li>
+
+<li><a href="siswa.html">🎓 Siswa</a></li>
+
+<li><a href="guru.html">👨‍🏫 Guru</a></li>
+
+<li><a href="pengumuman.html" class="active">📢 Pengumuman</a></li>
+
+<li><a href="upload.html">📁 Upload</a></li>
+
+<li><a href="users.html">👥 Users</a></li>
+
+<li><a href="settings.html">⚙️ Settings</a></li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="header">
+
+<h1>Pengumuman Sekolah</h1>
+
+<button
+class="add-btn"
+onclick="openModal()">
+
++ Buat Pengumuman
+
+</button>
+
+</div>
+
+<div
+class="announcement-grid"
+id="announcementGrid">
+
+</div>
+
+</div>
+
+<div
+class="modal"
+id="modal">
+
+<div
+class="modal-content">
+
+<h2>
+Buat Pengumuman
+</h2>
+
+<input
+type="text"
+id="judul"
+placeholder="Judul Pengumuman">
+
+<textarea
+id="isi"
+placeholder="Isi Pengumuman">
+</textarea>
+
+<div class="modal-action">
+
+<button
+onclick="savePengumuman()">
+
+Simpan
+
+</button>
+
+<button
+onclick="closeModal()">
+
+Batal
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script
+src="js/pengumuman.js">
+</script>
+
+</body>
+</html>

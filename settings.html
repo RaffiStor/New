@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Settings</title>
+
+<link rel="stylesheet"
+href="css/settings.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">
+
+<h2>SMPNSATUKURUN</h2>
+
+<p>BY RAFFI</p>
+
+</div>
+
+<ul>
+
+<li><a href="dashboard.html">🏠 Dashboard</a></li>
+<li><a href="siswa.html">🎓 Siswa</a></li>
+<li><a href="guru.html">👨‍🏫 Guru</a></li>
+<li><a href="pengumuman.html">📢 Pengumuman</a></li>
+<li><a href="upload.html">📁 Upload</a></li>
+<li><a href="users.html">👥 Users</a></li>
+<li><a href="settings.html" class="active">⚙️ Settings</a></li>
+
+</ul>
+
+</div>
+
+<div class="main">
+
+<h1>Pengaturan Sistem</h1>
+
+<div class="settings-grid">
+
+<div class="card">
+
+<h2>Profil Admin</h2>
+
+<input
+type="text"
+id="adminName"
+placeholder="Nama Admin">
+
+<input
+type="email"
+id="adminEmail"
+placeholder="Email">
+
+<button onclick="saveProfile()">
+Simpan Profil
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Ganti Password</h2>
+
+<input
+type="password"
+id="oldPassword"
+placeholder="Password Lama">
+
+<input
+type="password"
+id="newPassword"
+placeholder="Password Baru">
+
+<button onclick="changePassword()">
+Ganti Password
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Tampilan</h2>
+
+<button onclick="toggleDarkMode()">
+🌙 Dark Mode
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Backup Data</h2>
+
+<button onclick="backupData()">
+⬇ Backup JSON
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/settings.js"></script>
+
+</body>
+</html>
